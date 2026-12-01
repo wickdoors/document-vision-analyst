@@ -1,0 +1,6 @@
+.env
+*.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+hasil_evaluasi_ab.csv
