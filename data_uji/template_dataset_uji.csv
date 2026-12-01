@@ -1,0 +1,31 @@
+sample_id,category,image_path,question,expected_keyword,is_blurry
+DOC-01,struk_nota,data_uji/sampel_01.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-02,formulir_surat,data_uji/sampel_02.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-03,tabel_catatan,data_uji/sampel_03.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-04,struk_nota,data_uji/sampel_04.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-05,formulir_surat,data_uji/sampel_05.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-06,tabel_catatan,data_uji/sampel_06.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-07,struk_nota,data_uji/sampel_07.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-08,formulir_surat,data_uji/sampel_08.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-09,tabel_catatan,data_uji/sampel_09.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-10,struk_nota,data_uji/sampel_10.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-11,formulir_surat,data_uji/sampel_11.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-12,tabel_catatan,data_uji/sampel_12.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-13,struk_nota,data_uji/sampel_13.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-14,formulir_surat,data_uji/sampel_14.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-15,tabel_catatan,data_uji/sampel_15.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-16,struk_nota,data_uji/sampel_16.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-17,formulir_surat,data_uji/sampel_17.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-18,tabel_catatan,data_uji/sampel_18.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-19,struk_nota,data_uji/sampel_19.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-20,formulir_surat,data_uji/sampel_20.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-21,tabel_catatan,data_uji/sampel_21.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-22,struk_nota,data_uji/sampel_22.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-23,formulir_surat,data_uji/sampel_23.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-24,tabel_catatan,data_uji/sampel_24.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-25,struk_nota,data_uji/sampel_25.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-26,formulir_surat,data_uji/sampel_26.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-27,tabel_catatan,data_uji/sampel_27.jpg,"Apa topik utama catatan tabel ini?",rekap,true
+DOC-28,struk_nota,data_uji/sampel_28.jpg,"Berapa total pembayaran pada struk ini?",rp,false
+DOC-29,formulir_surat,data_uji/sampel_29.jpg,"Apa perihal atau judul utama dokumen ini?",formulir,false
+DOC-30,tabel_catatan,data_uji/sampel_30.jpg,"Apa topik utama catatan tabel ini?",rekap,true

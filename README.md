@@ -18,7 +18,7 @@ Solusi ini mengimplementasikan **3-Stage Multimodal Document Analysis Pipeline**
 - **Evaluasi Sistematis (Modul 10):** Mencatat latensi (`latency_sec`), total token (`total_tokens`), status *fallback*, serta menyediakan skrip A/B testing (`evaluate.py`) untuk membandingkan *baseline zero-shot* dengan *pipeline* terstruktur pada sampel uji.
 - **Keamanan Berlapis / Defense-in-Depth (Modul 11):** Memperlakukan isi dokumen sebagai data tidak tepercaya, memisahkan blok `<EXTRACTED_DOCUMENT_DATA>` dan `<USER_REQUEST>` untuk mitigasi *indirect prompt injection*, memvalidasi skema keluaran dengan Pydantic, serta menyediakan jalur *fallback* bila *parsing* gagal.
 - **Responsible AI & Privasi (Modul 12):** Mencatat bagian buram/hilang ke `unclear_or_missing` alih-alih mengarang jawaban, menyarankan verifikasi manual pada bagian ragu/krusial, serta menerapkan anonimisasi data pribadi (nama, identitas, kontak, rekening) pada data uji dan log sesuai prinsip privasi & UU PDP.
-- **Tata Kelola & Estimasi Biaya (Modul 13):** Menyimpan versi *prompt* di folder `prompts/`, menghitung rata-rata token per permintaan untuk proyeksi biaya per 1.000 dokumen, dan menggunakan `gemini-2.5-flash` sebagai pilihan seimbang antara kualitas dan biaya.
+- **Tata Kelola & Estimasi Biaya (Modul 13):** Menyimpan versi *prompt* di folder `prompts/`, menghitung rata-rata token per permintaan untuk proyeksi biaya per 1.000 dokumen, dan menggunakan `gemini-3.5-flash-lite` sebagai pilihan seimbang antara kualitas dan biaya.
 
 ## 4. Cara Menjalankan
 1. Buka `chatbox_document_analyst.ipynb` di Google Colab.
